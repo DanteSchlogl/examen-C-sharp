@@ -1,0 +1,11 @@
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\DomainModel\bin\Debug\net10.0\DomainModel.deps.json
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\DomainModel\bin\Debug\net10.0\DomainModel.dll
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\DomainModel\bin\Debug\net10.0\DomainModel.pdb
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\DomainModel\obj\Debug\net10.0\DomainModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\DomainModel\obj\Debug\net10.0\DomainModel.AssemblyInfoInputs.cache
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\DomainModel\obj\Debug\net10.0\DomainModel.AssemblyInfo.cs
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\DomainModel\obj\Debug\net10.0\DomainModel.csproj.CoreCompileInputs.cache
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\DomainModel\obj\Debug\net10.0\DomainModel.dll
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\DomainModel\obj\Debug\net10.0\refint\DomainModel.dll
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\DomainModel\obj\Debug\net10.0\DomainModel.pdb
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\DomainModel\obj\Debug\net10.0\ref\DomainModel.dll

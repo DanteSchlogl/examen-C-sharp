@@ -1,0 +1,17 @@
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\bin\Debug\net10.0\BLL.deps.json
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\bin\Debug\net10.0\BLL.dll
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\bin\Debug\net10.0\BLL.pdb
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\bin\Debug\net10.0\DAL.dll
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\bin\Debug\net10.0\DomainModel.dll
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\bin\Debug\net10.0\DAL.pdb
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\bin\Debug\net10.0\DomainModel.pdb
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\obj\Debug\net10.0\BLL.csproj.AssemblyReference.cache
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\obj\Debug\net10.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\obj\Debug\net10.0\BLL.AssemblyInfoInputs.cache
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\obj\Debug\net10.0\BLL.AssemblyInfo.cs
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\obj\Debug\net10.0\BLL.csproj.CoreCompileInputs.cache
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\obj\Debug\net10.0\BLL.csproj.Up2Date
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\obj\Debug\net10.0\BLL.dll
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\obj\Debug\net10.0\refint\BLL.dll
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\obj\Debug\net10.0\BLL.pdb
+C:\Users\dante\Desktop\Analisis de Sistemas 3°\Practica III\practica C\pre-examen\BLL\obj\Debug\net10.0\ref\BLL.dll
